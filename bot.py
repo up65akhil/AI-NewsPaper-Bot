@@ -15,7 +15,7 @@ from dotenv import load_dotenv
 load_dotenv()
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.3)
+llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0.3)
 search_tool = TavilySearch(max_results=5, search_depth="advanced", topic="news")
 
 SYSTEM_PROMPT = """You are the Chief Editor of 'THE TELEGRAM DAILY'. 
